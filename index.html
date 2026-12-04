@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Teju's developer portfolio showcasing web development, AI and machine learning projects.">
+
+    <title>Teju | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Teju<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+
+                <button id="theme-toggle" class="theme-button"
+                    aria-label="Switch color theme">
+                    ☀
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    HELLO, WORLD! I'M
+                </p>
+
+                <h1>
+                    Teju Vasavi
+                    <span>Developer in Progress.</span>
+                </h1>
+
+                <p class="hero-description">
+                    I'm a B.Tech CSE-AIML student passionate about
+                    web development, artificial intelligence and
+                    building useful digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="button primary-button">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="button secondary-button">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/tejavasavialugu13"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="#contact">
+                        Let's Connect ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="profile-card">
+
+                    <div class="profile-top">
+                        <span class="status-dot"></span>
+                        <span>AVAILABLE TO LEARN & BUILD</span>
+                    </div>
+
+                    <div class="profile-avatar">
+                        T
+                    </div>
+
+                    <h2>Teju Vasavi</h2>
+
+                    <p>CSE - Artificial Intelligence & Machine Learning</p>
+
+                    <div class="profile-tags">
+                        <span>Web Development</span>
+                        <span>Python</span>
+                        <span>AI / ML</span>
+                    </div>
+
+                    <div class="profile-bottom">
+                        <span>Currently learning</span>
+                        <strong>Full Stack Development</strong>
+                    </div>
+
+                </div>
+
+                <div class="floating-symbol symbol-one">
+                    &lt;/&gt;
+                </div>
+
+                <div class="floating-symbol symbol-two">
+                    AI
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <h3>Curious mind. Creative builder.</h3>
+
+                    <p>
+                        I'm currently pursuing my B.Tech in Computer
+                        Science and Engineering with a specialization
+                        in Artificial Intelligence and Machine Learning.
+                    </p>
+
+                    <p>
+                        I enjoy exploring technology, learning programming
+                        and turning ideas into practical projects.
+                        I'm continuously improving my skills through
+                        hands-on development and internships.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled software developer
+                        and contribute to meaningful technology projects.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's work together ↗
+                    </a>
+
+                </div>
+
+
+                <div class="about-details">
+
+                    <div class="detail-card">
+                        <span>Education</span>
+                        <strong>B.Tech</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Specialization</span>
+                        <strong>CSE - AIML</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>College</span>
+                        <strong>SRK Institute of Technology</strong>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>Interests</span>
+                        <strong>Development & AI</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section class="section container" id="skills">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My Skills</h2>
+                <p>Technologies I'm learning and practising.</p>
+            </div>
+
+
+            <div class="skills-grid" id="skills-container">
+
+                <!-- JavaScript adds skills here -->
+
+            </div>
+
+
+            <div class="skill-manager">
+
+                <h3>Manage My Skills</h3>
+
+                <p>Add a technology you are currently learning.</p>
+
+                <div class="skill-input-group">
+
+                    <input type="text" id="new-skill"
+                        placeholder="Enter a skill">
+
+                    <button class="button primary-button"
+                        id="add-skill">
+                        Add Skill
+                    </button>
+
+                </div>
+
+                <p id="skill-message" class="message" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section class="section container" id="projects">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY WORK</p>
+                <h2>Featured Projects</h2>
+                <p>Some projects I've worked on during my learning journey.</p>
+            </div>
+
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <div class="project-number">01</div>
+
+                    <div class="project-icon">🛡️</div>
+
+                    <h3>GuardianEye</h3>
+
+                    <p>
+                        A cyberbullying detection project focused on
+                        identifying harmful online text using AI
+                        and machine learning.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>AI / ML</span>
+                        <span>NLP</span>
+                    </div>
+
+                    <a href="https://huggingface.co/spaces/DEEPTHIcsp/GuardianEye"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+                        View Project ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-number">02</div>
+
+                    <div class="project-icon">🤖</div>
+
+                    <h3>FAQ Chatbot</h3>
+
+                    <p>
+                        A Python-based chatbot that responds to
+                        frequently asked questions using a
+                        predefined FAQ dataset.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Chatbot</span>
+                        <span>JSON</span>
+                    </div>
+
+                    <a href="https://github.com/tejavasavialugu13/CodeAlpha-FAQ-Chatbot"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+                        View Project ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-number">03</div>
+
+                    <div class="project-icon">👁️</div>
+
+                    <h3>Object Detection & Tracking</h3>
+
+                    <p>
+                        An AI internship project using computer
+                        vision techniques to detect and track
+                        objects in video streams.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>YOLO</span>
+                        <span>OpenCV</span>
+                    </div>
+
+                    <a href="https://github.com/tejavasavialugu13/CodeAlpha-Object-Detection-Tracking"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+                        View Project ↗
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-number">04</div>
+
+                    <div class="project-icon">🌐</div>
+
+                    <h3>Responsive Blog Application</h3>
+
+                    <p>
+                        A responsive blog application developed
+                        as a frontend development internship task.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="https://github.com/tejavasavialugu13/codomax-module-1-blog-app"
+                        target="_blank" rel="noopener noreferrer"
+                        class="project-link">
+                        View Project ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+
+        <section class="section container" id="experience">
+
+            <div class="section-heading">
+                <p class="eyebrow">MY LEARNING JOURNEY</p>
+                <h2>Internship Experience</h2>
+            </div>
+
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            AI & APPLICATION DEVELOPMENT
+                        </span>
+
+                        <h3>CodeAlpha</h3>
+
+                        <p>
+                            Worked on practical development tasks
+                            involving Python, chatbot development,
+                            language translation and computer vision.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            WEB DEVELOPMENT
+                        </span>
+
+                        <h3>Codomax</h3>
+
+                        <p>
+                            Practised frontend and full-stack
+                            development through hands-on project tasks,
+                            including a responsive blog application.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="section container" id="contact">
+
+            <div class="contact-card">
+
+                <p class="eyebrow">GET IN TOUCH</p>
+
+                <h2>Have an idea? Let's connect.</h2>
+
+                <p>
+                    I'm interested in learning, collaborating and
+                    exploring new opportunities in technology.
+                </p>
+
+
+                <form id="contact-form">
+
+                    <div class="form-row">
+
+                        <input type="text" id="contact-name"
+                            placeholder="Your name" required>
+
+                        <input type="email" id="contact-email"
+                            placeholder="Your email" required>
+
+                    </div>
+
+                    <textarea id="contact-message"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                    <button type="submit"
+                        class="button primary-button">
+                        Send Message ↗
+                    </button>
+
+                </form>
+
+                <p id="form-message" class="message"
+                    aria-live="polite"></p>
+
+
+                <div class="contact-social">
+
+                    <a href="https://github.com/tejavasavialugu13"
+                        target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                Designed and built with ❤️ by Teju Vasavi
+            </p>
+
+            <p>
+                © <span id="current-year"></span> All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
